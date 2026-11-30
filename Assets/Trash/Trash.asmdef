@@ -1,0 +1,4 @@
+{
+    "name": "Forgotten.Trash",
+    "defineConstraints": [ "FORGOTTEN_TRASH_COMPILE" ]
+}

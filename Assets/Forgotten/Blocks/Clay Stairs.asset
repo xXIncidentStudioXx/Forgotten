@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2f6837ad7d0fc5488503732baa7eed7, type: 3}
+  m_Name: Clay Stairs
+  m_EditorClassIdentifier: Assembly-CSharp::Forgotten.Blocks.BlockType
+  id: clay_stairs
+  displayName: Clay Stairs
+  material: {fileID: 2100000, guid: 5d8e142781bd6d54a9e98c15d7207a79, type: 2}
+  topMaterial: {fileID: 0}
+  bottomMaterial: {fileID: 0}
+  axis: 0
+  upright: {fileID: 0}
+  alongX: {fileID: 0}
+  alongZ: {fileID: 0}
+  stairTurns:
+  - {fileID: 11400000}
+  - {fileID: 11400000, guid: 701c9eddd7bed864496f90b63c2d574d, type: 2}
+  - {fileID: 11400000, guid: 13bed6f1d6052eb40b15a2c6719d01ea, type: 2}
+  - {fileID: 11400000, guid: 8d402299693aab24bb0bf7e2cd087a7a, type: 2}
+  - {fileID: 11400000, guid: 628e835f7d7ca5b49a8d44437a81dd4b, type: 2}
+  - {fileID: 11400000, guid: 98c1de0ad8bbacd4c99a5bd772747649, type: 2}
+  - {fileID: 11400000, guid: 2102f481416008445b304c9752c93fc9, type: 2}
+  - {fileID: 11400000, guid: 5f77262c12d0f74479c63963b045f259, type: 2}
+  stair: 1
+  table: 0
+  box: 0
+  anvil: 0
+  ironAnvil: 0
+  pane: 0
+  door: 0
+  doorOpen: 0
+  doorTop: 0
+  doorTurns: []
+  stairFacing: 0
+  stairUpsideDown: 0
+  halfTurns: []
+  halfSpot: 0
+  frontMaterial: {fileID: 0}
+  frontFace: 0
+  facingTurns: []
+  facing: 0
+  furnace: 0
+  facingLit: 0
+  randomRotation: 0
+  hardness: 0.65
+  isSolid: 1
+  seeThrough: 0
+  unbreakable: 0
+  liquid: 0
+  glows: 0
+  liquidGroup: 
+  flowLevel: 0
+  falls: 0
+  hideFromHotbar: 0
+  cross: 0
+  web: 0
+  crossHeight: 1
+  lying: 0
+  lyingSize: 1
+  spike: 0
+  replaceable: 0
+  climbable: 0
+  climbSpeed: 2.4
+  height: 1
+  fullBlock: {fileID: 0}
+  halfBlock: {fileID: 0}
+  breakSound: {fileID: 0}
+  placeSound: {fileID: 0}

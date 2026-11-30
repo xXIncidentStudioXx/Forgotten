@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2f6837ad7d0fc5488503732baa7eed7, type: 3}
+  m_Name: Cobblestone
+  m_EditorClassIdentifier: Assembly-CSharp::Forgotten.Blocks.BlockType
+  id: cobblestone
+  displayName: Cobblestone
+  material: {fileID: 2100000, guid: b116fc6d634a5164e9bad46784720a83, type: 2}
+  topMaterial: {fileID: 0}
+  bottomMaterial: {fileID: 0}
+  axis: 0
+  upright: {fileID: 0}
+  alongX: {fileID: 0}
+  alongZ: {fileID: 0}
+  stairTurns: []
+  stair: 0
+  table: 0
+  box: 0
+  anvil: 0
+  ironAnvil: 0
+  pane: 0
+  door: 0
+  doorOpen: 0
+  doorTop: 0
+  doorTurns: []
+  stairFacing: 0
+  stairUpsideDown: 0
+  halfTurns: []
+  halfSpot: 0
+  frontMaterial: {fileID: 0}
+  frontFace: 0
+  facingTurns: []
+  facing: 0
+  furnace: 0
+  facingLit: 0
+  randomRotation: 1
+  hardness: 2
+  isSolid: 1
+  seeThrough: 0
+  unbreakable: 0
+  liquid: 0
+  glows: 0
+  liquidGroup: 
+  flowLevel: 0
+  falls: 0
+  hideFromHotbar: 0
+  cross: 0
+  web: 0
+  crossHeight: 1
+  lying: 0
+  lyingSize: 1
+  spike: 0
+  replaceable: 0
+  climbable: 0
+  climbSpeed: 2.4
+  height: 1
+  fullBlock: {fileID: 0}
+  halfBlock: {fileID: 0}
+  breakSound: {fileID: 0}
+  placeSound: {fileID: 0}

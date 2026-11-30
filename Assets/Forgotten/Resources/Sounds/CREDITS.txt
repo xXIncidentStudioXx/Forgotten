@@ -1,0 +1,12 @@
+Footsteps, fire, block hits and the impacts in block breaks are based on recordings by NOX Sound (Essentials Series), released under CC0.
+Trimmed, cleaned, level-matched, and fire loops made seamless for Forgotten.
+
+The cracks and falling debris in block breaks (wood, stone, dirt, gravel, sand, leaves) use sounds from
+"Must Have Horror Sound Effects" by yourpalrob (https://yourpalrob.itch.io/must-have-horror-sound-effects).
+Free to use in any project, no credit required - but they may NOT be redistributed or repackaged as standalone
+sound files, even modified. Keep them inside the game only (no sharing these files on their own).
+
+Weather (rain, wind, thunder - Resources/Sounds/Weather): "Weather Elements" by Helton Yan
+(https://heltonyan.itch.io/weatherelements), licensed under Creative Commons Attribution 4.0 International
+(CC BY 4.0, http://creativecommons.org/licenses/by/4.0/). Trimmed, looped and levelled for Forgotten.
+CREDIT REQUIRED: this line (or one like it) must appear in the game's credits.

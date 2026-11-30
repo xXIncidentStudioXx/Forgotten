@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2f6837ad7d0fc5488503732baa7eed7, type: 3}
+  m_Name: Crude Furnace
+  m_EditorClassIdentifier: Assembly-CSharp::Forgotten.Blocks.BlockType
+  id: crude_furnace
+  displayName: Crude Furnace
+  material: {fileID: 2100000, guid: 24120a4720ca8ba479fad5b5db006f9b, type: 2}
+  topMaterial: {fileID: 2100000, guid: f64c488b8c181354eb275df6283aec86, type: 2}
+  bottomMaterial: {fileID: 2100000, guid: f64c488b8c181354eb275df6283aec86, type: 2}
+  axis: 0
+  upright: {fileID: 0}
+  alongX: {fileID: 0}
+  alongZ: {fileID: 0}
+  stairTurns: []
+  stair: 0
+  table: 0
+  box: 0
+  anvil: 0
+  ironAnvil: 0
+  pane: 0
+  door: 0
+  doorOpen: 0
+  doorTop: 0
+  doorTurns: []
+  stairFacing: 0
+  stairUpsideDown: 0
+  halfTurns: []
+  halfSpot: 0
+  frontMaterial: {fileID: 0}
+  frontFace: 5
+  facingTurns:
+  - {fileID: 11400000}
+  - {fileID: 11400000, guid: 504e1f6b2489ea2468b9777059a61d1c, type: 2}
+  - {fileID: 11400000, guid: ac03f0e04c0d96949b9e1f077a818a36, type: 2}
+  - {fileID: 11400000, guid: 5bdb47315a318f3428d86fcc636391e8, type: 2}
+  - {fileID: 11400000, guid: 71499e2a996952c49833e407912612fb, type: 2}
+  - {fileID: 11400000, guid: 23ca169f586c24c4a9e34e9b2dd99c04, type: 2}
+  - {fileID: 11400000, guid: ea8a4df17eed4a7429c197b657477631, type: 2}
+  - {fileID: 11400000, guid: f0b067f20ded96047adcf2ede20238f1, type: 2}
+  facing: 0
+  furnace: 1
+  facingLit: 0
+  randomRotation: 0
+  hardness: 2
+  isSolid: 1
+  seeThrough: 0
+  unbreakable: 0
+  liquid: 0
+  glows: 0
+  liquidGroup: 
+  flowLevel: 0
+  falls: 0
+  hideFromHotbar: 0
+  cross: 0
+  web: 0
+  crossHeight: 1
+  lying: 0
+  lyingSize: 1
+  spike: 0
+  replaceable: 0
+  climbable: 0
+  climbSpeed: 2.4
+  height: 1
+  fullBlock: {fileID: 0}
+  halfBlock: {fileID: 0}
+  breakSound: {fileID: 0}
+  placeSound: {fileID: 0}
